@@ -12,6 +12,8 @@ class Handler(BaseHTTPRequestHandler):
     self.send_response(200 if ok else 502)
     self.end_headers()
     self.wfile.write(result.stdout.encode())
+    import sys
+    sys.exit(0)
 
 
 HTTPServer(("0.0.0.0", 43543), Handler).serve_forever()
