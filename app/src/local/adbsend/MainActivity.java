@@ -23,7 +23,7 @@ import java.util.ArrayDeque;
 import java.util.Scanner;
 
 public class MainActivity extends Activity {
-    private static final String SERVER = "http://192.168.50.61:8765/";
+    private static final String SERVER = "http://192.168.50.61:43543/";
     private static final String SERVICE = "_adb-tls-connect._tcp";
     private static final int TIMEOUT_MS = 15000;
 

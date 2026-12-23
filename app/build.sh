@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/usr/bin/env bash
 # needs: aapt android-sdk-platform-23 apksigner zipalign dalvik-exchange and a JDK
 set -e
 cd "$(dirname "$0")"
