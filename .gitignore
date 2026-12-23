@@ -6,3 +6,10 @@
 **/__pycache__/**
 __pycache__
 .ruff_cache
+app/out
+**/*.apk
+**/*.apk*
+.android-sdk
+**/.android-sdk
+.gradle
+**/build

@@ -17,23 +17,21 @@ let
           "cmake"
           "cmdline-tools"
         ];
-      android_sdk.accept_license = true; # accepts Google's SDK license
+      android_sdk.accept_license = true;
     };
   };
   lib = pkgs.lib;
   android = pkgs.androidenv.composeAndroidPackages {
     platformVersions = [ "34" ];
-    buildToolsVersions = [ "34.0.0" ];
+    buildToolsVersions = [ "35.0.0" ];
   };
   sdk = "${android.androidsdk}/libexec/android-sdk";
 in
 pkgs.mkShell {
   packages = with pkgs; [
-    kotlin
     jdk17
-    zip
     android-tools
   ];
   ANDROID_JAR = "${sdk}/platforms/android-34/android.jar";
-  BUILD_TOOLS = "${sdk}/build-tools/34.0.0";
+  BUILD_TOOLS = "${sdk}/build-tools/35.0.0";
 }
